@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Business Card",
   description: "Business Card",
-  icons:"https:bitbusters.netlify.app/logo.png",
+  icons:"https://bitbusters.netlify.app/logo.png",
 };
 
 export default function RootLayout({

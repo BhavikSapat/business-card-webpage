@@ -43,7 +43,7 @@ export default function EcardProfile({ data }: { data?: any }) {
   const linkedinUrl = contactInfo.linkedin || "";
 
   return (
-    <div className="h-[100vh] bg-white text-gray-800 font-sans relative overflow-x-hidden">
+    <div className="h-auto pb-5 bg-white text-gray-800 font-sans relative overflow-x-hidden">
       
       <div 
         className="absolute top-0 left-1/2 -translate-x-1/2 w-[110%] md:w-[110%] h-26 md:h-34 rounded-b-[100%] -z-0"
@@ -52,7 +52,7 @@ export default function EcardProfile({ data }: { data?: any }) {
 
       <div className="max-w-md mx-auto pt-10 md:pt-20 px-4 flex flex-col items-center relative z-10">
         
-        <div className="w-full bg-white rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.08)] border border-gray overflow-hidden relative p-6 aspect-[1.6/1] flex flex-col justify-between">
+        <div className="w-full bg-white rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.08)] border border-gray overflow-hidden relative p-6 aspect-[1.7/1] flex flex-col justify-between">
           
           <Image 
             src={cardBackgroundImage}

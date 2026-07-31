@@ -35,12 +35,6 @@
           "placeholder": "Image URL"
         },
         {
-          "name": "cardLogo",
-          "type": "image",
-          "label": "Card Logo URL",
-          "placeholder": "Image URL"
-        },
-        {
           "name": "cardBg",
           "type": "image",
           "label": "Card Background Image URL",

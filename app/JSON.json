@@ -18,7 +18,7 @@
         },
         {
           "name": "image",
-          "type": "url",
+          "type": "image",
           "label": "Profile Image URL",
           "placeholder": "Image URL"
         },
@@ -30,19 +30,19 @@
         },
         {
           "name": "logo",
-          "type": "url",
+          "type": "image",
           "label": "Company Logo URL",
           "placeholder": "Image URL"
         },
         {
           "name": "cardLogo",
-          "type": "url",
+          "type": "image",
           "label": "Card Logo URL",
           "placeholder": "Image URL"
         },
         {
           "name": "cardBg",
-          "type": "url",
+          "type": "image",
           "label": "Card Background Image URL",
           "placeholder": "Image URL"
         },
